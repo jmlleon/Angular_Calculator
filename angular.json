@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "YuriSolWebSite": {
+    "Angular_Calculator": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -13,7 +13,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:browser",
           "options": {
-            "outputPath": "dist/yuri-sol-web-site",
+            "outputPath": "dist/Angular_Calculator",
             "index": "src/index.html",
             "main": "src/main.ts",
             "polyfills": "src/polyfills.ts",
@@ -68,10 +68,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "YuriSolWebSite:build:production"
+              "browserTarget": "Angular_Calculator:build:production"
             },
             "development": {
-              "browserTarget": "YuriSolWebSite:build:development"
+              "browserTarget": "Angular_Calculator:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -79,7 +79,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "YuriSolWebSite:build"
+            "browserTarget": "Angular_Calculator:build"
           }
         },
         "test": {
