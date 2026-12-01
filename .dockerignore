@@ -1,0 +1,8 @@
+.dockerignore
+.env
+.git
+.github
+#.gitignore
+.gitattributes
+.vscode
+/node_modules
